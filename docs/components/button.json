@@ -1,0 +1,53 @@
+{
+  "slug": "button",
+  "name": "Button",
+  "figmaKey": "b5a64c66f3057bdc6a28d1775bc44cf2aee048c7",
+  "role": "Triggers an action or moves the user to the next step.",
+  "rules": [
+    {
+      "name": "Hierarchy",
+      "definition": "Only one primary action per area.",
+      "dos": [
+        "Use one Primary button per action area."
+      ],
+      "donts": [
+        "Don't place two Primary buttons side by side."
+      ]
+    },
+    {
+      "name": "Label",
+      "definition": "The label states the action.",
+      "dos": [
+        "Start the label with a verb."
+      ],
+      "donts": [
+        "Don't use vague labels such as \"OK\" or \"Click here\"."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "t": "text",
+      "html": "The Primary variant uses <span class=\"vchip\" data-v=\"color/action/primary\"></span> as its fill, with <span class=\"vchip\" data-v=\"spacing/24\"></span> of horizontal padding and <span class=\"vchip\" data-v=\"spacing/12\"></span> of vertical padding."
+    },
+    {
+      "t": "table",
+      "rows": [
+        [
+          "Variant",
+          "Use"
+        ],
+        [
+          "Primary",
+          "The main action of an area"
+        ],
+        [
+          "Secondary",
+          "An alternative or less important action"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-04T20:00:00Z",
+  "updatedBy": "Initial import"
+}

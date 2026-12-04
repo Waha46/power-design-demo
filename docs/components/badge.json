@@ -1,0 +1,26 @@
+{
+  "slug": "badge",
+  "name": "Badge",
+  "figmaKey": "61995ed23cc60134ada187875cd719a68476d2f9",
+  "role": "Highlights a short status or attribute next to related content.",
+  "rules": [
+    {
+      "name": "Content",
+      "definition": "A badge holds one short piece of information.",
+      "dos": [
+        "Keep it to one or two words."
+      ],
+      "donts": [
+        "Don't use a badge as a button."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "t": "text",
+      "html": "The badge sits on <span class=\"vchip\" data-v=\"color/surface/spot\"></span> with text in <span class=\"vchip\" data-v=\"color/text/primary\"></span>. Keep it <b>next to</b> the content it describes."
+    }
+  ],
+  "updatedAt": "2026-12-04T20:00:00Z",
+  "updatedBy": "Initial import"
+}

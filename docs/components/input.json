@@ -1,0 +1,40 @@
+{
+  "slug": "input",
+  "name": "Input",
+  "figmaKey": "6a93402d830cd3eb9a3cc3a2333bbd2868669451",
+  "role": "Collects a single line of text entered by the user.",
+  "rules": [
+    {
+      "name": "Label",
+      "definition": "Every field has a visible label.",
+      "dos": [
+        "Always show a label above the field."
+      ],
+      "donts": [
+        "Don't rely on the placeholder as a label."
+      ]
+    },
+    {
+      "name": "Placeholder",
+      "definition": "The placeholder gives an example of the expected format.",
+      "dos": [
+        "Show a realistic example value."
+      ],
+      "donts": [
+        "Don't repeat the label in the placeholder."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "t": "text",
+      "html": "The field border uses <span class=\"vchip\" data-v=\"color/border/subtle\"></span> and the corners use <span class=\"vchip\" data-v=\"radius/md\"></span>."
+    },
+    {
+      "t": "note",
+      "text": "Validation messages appear under the field, never inside the placeholder."
+    }
+  ],
+  "updatedAt": "2026-12-04T20:00:00Z",
+  "updatedBy": "Initial import"
+}

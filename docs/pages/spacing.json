@@ -1,0 +1,18 @@
+{
+  "id": "spacing",
+  "sec": "Foundations",
+  "name": "Spacing",
+  "order": 2,
+  "blocks": [
+    {
+      "t": "text",
+      "html": "Spacing follows a 4-point grid. The default gap between stacked elements is <span class=\"vchip\" data-v=\"spacing/16\"></span>."
+    },
+    {
+      "t": "tokens",
+      "group": "spacing"
+    }
+  ],
+  "updatedAt": "2026-12-04T20:00:00Z",
+  "updatedBy": "Initial import"
+}

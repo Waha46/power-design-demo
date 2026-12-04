@@ -1,0 +1,36 @@
+{
+  "id": "writing",
+  "sec": "Guidelines",
+  "name": "Writing conventions",
+  "order": 3,
+  "blocks": [
+    {
+      "t": "note",
+      "text": "These rules apply to every interface text, in every product."
+    },
+    {
+      "t": "rule",
+      "name": "Numbers",
+      "definition": "Write numbers in digits, with a space before the unit.",
+      "dos": [
+        "Write 15 kWh."
+      ],
+      "donts": [
+        "Don't write fifteen kWh or 15kWh."
+      ]
+    },
+    {
+      "t": "rule",
+      "name": "Dates",
+      "definition": "Spell out the month in full.",
+      "dos": [
+        "Write 3 December 2026."
+      ],
+      "donts": [
+        "Don't write 03/12/26."
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-04T20:00:00Z",
+  "updatedBy": "Initial import"
+}

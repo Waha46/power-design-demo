@@ -1,0 +1,14 @@
+.pd-input { display: flex; flex-direction: column; gap: 6px; font-family: Nunito, system-ui, sans-serif; }
+.pd-input__label { font-weight: 700; font-size: 14px; color: var(--color-text-primary); }
+.pd-input__field {
+  font: 15px/1.4 Nunito, system-ui, sans-serif;
+  color: var(--color-text-primary);
+  padding: var(--spacing-12) 14px;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: #fff;
+}
+.pd-input__field::placeholder { color: var(--color-text-placeholder); }
+.pd-input__field:focus { outline: 2px solid var(--color-action-primary); outline-offset: 1px; }
+.pd-input__field[aria-invalid='true'] { border-color: #c0392b; }
+.pd-input__error { margin: 0; font-size: 13px; color: #c0392b; }

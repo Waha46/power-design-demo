@@ -1,0 +1,8 @@
+.pd-badge {
+  display: inline-block;
+  font: 700 13px/1.4 Nunito, system-ui, sans-serif;
+  padding: var(--spacing-4) 10px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-spot);
+  color: var(--color-text-primary);
+}

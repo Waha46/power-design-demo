@@ -1,0 +1,13 @@
+.pd-button {
+  font: 700 16px/1.25 Nunito, system-ui, sans-serif;
+  padding: var(--spacing-12) var(--spacing-24);
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--color-action-primary);
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+.pd-button--primary { background: var(--color-action-primary); color: var(--color-text-on-action); }
+.pd-button--secondary { background: transparent; color: var(--color-action-primary); }
+.pd-button:hover:not(:disabled) { filter: brightness(1.12); }
+.pd-button:focus-visible { outline: 3px solid var(--color-action-primary); outline-offset: 2px; }
+.pd-button:disabled { opacity: 0.45; cursor: not-allowed; }
