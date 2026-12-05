@@ -1,0 +1,28 @@
+# Runs on every pull request (including the ones opened from Figma):
+# token values, documentation rules, types and the full build must pass before merging.
+name: Checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build tokens from Figma variables
+        run: npm run tokens
+      - name: Check documentation rules
+        run: npm run check
+      - name: Type check
+        run: npm run typecheck
+      - name: Build package and site
+        run: npm run build
