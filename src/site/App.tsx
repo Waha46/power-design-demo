@@ -91,7 +91,7 @@ export function App() {
   return (
     <div className="shell">
       <header className="top">
-        <a href="#/" className="brand"><span>PD</span>Power Design</a>
+        <a href="#/" className="brand"><span>DS</span>Power Design</a>
         <button className="menu" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(o => !o)}>Menu</button>
       </header>
       <nav id="nav" className={open ? 'nav nav--open' : 'nav'} aria-label="Documentation">
